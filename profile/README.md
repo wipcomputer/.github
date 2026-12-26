@@ -1,10 +1,8 @@
 # WIP Computer
 
-**Learning Dreaming Machines.**
+Learning Dreaming Machines.
 
-WIP Computer is building open-source portable memory and human-in-the-loop control across every AI a person uses.
+*Building open-source human-in-the-loop portable memory*
 
-## See it in action
-
-- [wip.computer](https://wip.computer/)
-- [parkertoddbrooks.com](https://parkertoddbrooks.com/)
+[wip.computer](https://wip.computer/)  
+[parkertoddbrooks.com](https://parkertoddbrooks.com/)
